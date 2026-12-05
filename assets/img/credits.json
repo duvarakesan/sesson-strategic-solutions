@@ -1,0 +1,50 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f170818310-1280.jpg",
+   "files": [
+    "photo-f170818310-500.jpg",
+    "photo-f170818310-960.jpg",
+    "photo-f170818310-1280.jpg"
+   ],
+   "id": "f170818310",
+   "alt": "Meeting room (mr-go3-v)",
+   "by": "Architekten Bernhardt + Partner ( www.bp-da.de )",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Meeting_room_(mr-go3-v).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f170311839.jpg",
+   "files": [
+    "photo-f170311839-500.jpg",
+    "photo-f170311839-960.jpg",
+    "photo-f170311839.jpg"
+   ],
+   "id": "f170311839",
+   "alt": "Supernova Seminar Room (upr IMG 5587-CC)",
+   "by": "ESO/P. Horálek",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Supernova_Seminar_Room_(upr_IMG_5587-CC).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f61804846-1280.jpg",
+   "files": [
+    "photo-f61804846-500.jpg",
+    "photo-f61804846-960.jpg",
+    "photo-f61804846-1280.jpg"
+   ],
+   "id": "f61804846",
+   "alt": "Elegant boardroom (Unsplash)",
+   "by": "Benjamin Child bchild311",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Elegant_boardroom_(Unsplash).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}
